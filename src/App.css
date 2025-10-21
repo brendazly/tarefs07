@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #bbd3db;
+  height: 95vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input{
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #c1c1c1;
+  border-radius: 7px;
+  font-size: 16px; 
+  background-color: rgb(255, 255, 255);
+  width: 334px;
+  color: black;
+}
+
+p{
+  font-size: 30px;
+  font-weight: bold;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;  text-align: center;
+  color: rgb(79, 82, 107) ;
+  text-align: left;
+}
